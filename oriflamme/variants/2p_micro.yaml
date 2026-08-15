@@ -1,0 +1,7 @@
+# Tiny exactness harness: small enough for exact best response / tabular CFR.
+name: 2p_micro
+n_players: 2
+deck: [SOLDIER, SPY, HEIR, LORD]
+remove_count: 1
+hand_size: 3
+rounds: 2

@@ -1,0 +1,7 @@
+# Full deck, the real game.
+name: 3p_full
+n_players: 3
+deck: [ARCHER, SOLDIER, SPY, HEIR, SHAPESHIFTER, LORD, ASSASSINATION, ROYAL_DECREE, AMBUSH, CONSPIRACY]
+remove_count: 3
+hand_size: 7
+rounds: 6

@@ -1,0 +1,13 @@
+# Base deck — one of each per family. `key` is the card NAME (Shapeshifter keeps
+# its own name while copying an ability, so name and ability are separate fields).
+cards:
+  - {id: 0, key: ARCHER,        kind: character, ability: ELIMINATE_EDGE}
+  - {id: 1, key: SOLDIER,       kind: character, ability: ELIMINATE_ADJACENT}
+  - {id: 2, key: SPY,           kind: character, ability: STEAL_ADJACENT}
+  - {id: 3, key: HEIR,          kind: character, ability: GAIN2_IF_NAME_UNIQUE}
+  - {id: 4, key: SHAPESHIFTER,  kind: character, ability: COPY_ADJACENT}
+  - {id: 5, key: LORD,          kind: character, ability: GAIN_PER_ADJACENT_FAMILY}
+  - {id: 6, key: ASSASSINATION, kind: intrigue,  ability: ELIMINATE_ANY}
+  - {id: 7, key: ROYAL_DECREE,  kind: intrigue,  ability: MOVE_CARD}
+  - {id: 8, key: AMBUSH,        kind: intrigue,  ability: AMBUSH}
+  - {id: 9, key: CONSPIRACY,    kind: intrigue,  ability: DOUBLE_TOKENS}
